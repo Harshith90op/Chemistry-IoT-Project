@@ -31,8 +31,8 @@
 #include <WebServer.h>
 #include <BlynkSimpleEsp32.h>
 
-const char* ssid     = "OPPO A3 Pro 5G";
-const char* password = "88888888";
+const char* ssid     = "WIFI_NAME";
+const char* password = "WIFI_PASSWORD";
 
 #define SOIL_PIN       35
 #define LEVEL_PIN      34
