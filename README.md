@@ -31,4 +31,4 @@ An IoT system that monitors soil moisture and waters plants automatically.
 Department of Chemistry
 
 ## Dashboard screenshot
-![Dashboard screenshot](images/dashboard.png)
+![Dashboard screenshot](images/1.png)
