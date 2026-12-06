@@ -33,10 +33,10 @@ An ESP32-based system that monitors soil moisture and water level and waters pla
 ## Dashboards
 
 ### Web Dashboard
-![Web dashboard](1.png)
+![Web dashboard](images/1.png)
 
 ### Blynk Dashboard
-![Blynk dashboard](2.png)
+![Blynk dashboard](images/2.png)
 
 
 ## How to Run
