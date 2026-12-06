@@ -49,6 +49,3 @@ An ESP32-based system that monitors soil moisture and water level and waters pla
 ## Limitations
 - Runs on batteries; a mains power supply was not added due to time constraints.
 
-
-## Department
-Department of Chemistry
